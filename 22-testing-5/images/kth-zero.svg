@@ -1,0 +1,20 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="800" height="270" viewBox="0 0 800 270" role="img" aria-labelledby="title desc">
+  <title id="title">Поиск второго нуля на отрезке со второй по четвёртую позицию</title>
+  <desc id="desc">В массиве 0, 7, 0, 0, 2 слева от запроса есть один ноль. Второй ноль запроса является третьим нулём всего массива и стоит на позиции 4.</desc>
+  <rect width="800" height="270" rx="18" fill="#f8fafc"/>
+  <text x="28" y="42" font-family="Arial,sans-serif" font-size="24" fill="#172033">Задача E: второй ноль на [2, 4]</text>
+  <text x="28" y="82" font-family="Arial,sans-serif" font-size="17" fill="#4b5563">позиция</text>
+  <text x="28" y="133" font-family="Arial,sans-serif" font-size="17" fill="#4b5563">значение</text>
+  <g font-family="Arial,sans-serif" font-size="22" text-anchor="middle">
+    <rect x="170" y="96" width="96" height="56" rx="8" fill="#dbeafe"/>
+    <rect x="274" y="96" width="96" height="56" rx="8" fill="#e5e7eb"/>
+    <rect x="378" y="96" width="96" height="56" rx="8" fill="#dcfce7"/>
+    <rect x="482" y="96" width="96" height="56" rx="8" fill="#86efac"/>
+    <rect x="586" y="96" width="96" height="56" rx="8" fill="#e5e7eb"/>
+    <text x="218" y="85">1</text><text x="322" y="85">2</text><text x="426" y="85">3</text><text x="530" y="85">4</text><text x="634" y="85">5</text>
+    <text x="218" y="133">0</text><text x="322" y="133">7</text><text x="426" y="133">0</text><text x="530" y="133">0</text><text x="634" y="133">2</text>
+  </g>
+  <path d="M274 165v13h304v-13" fill="none" stroke="#16a34a" stroke-width="3"/>
+  <text x="426" y="202" font-family="Arial,sans-serif" font-size="17" text-anchor="middle" fill="#166534">отрезок запроса [2, 4]</text>
+  <text x="28" y="245" font-family="Arial,sans-serif" font-size="18" fill="#172033">1 ноль до l + 2-й ноль на отрезке = 3-й ноль всего массива → позиция 4</text>
+</svg>
