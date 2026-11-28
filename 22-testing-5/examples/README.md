@@ -16,7 +16,7 @@ g++ -std=c++17 -O2 -Wall -Wextra -pedantic a_rectangles.cpp -o a_rectangles.exe
 | C | [c_max_count.cpp](c_max_count.cpp) | Максимум и его количество в дереве |
 | D | [d_first_ge.cpp](d_first_ge.cpp) | Первый подходящий элемент по максимуму вершины |
 | E | [e_kth_zero.cpp](e_kth_zero.cpp) | Число нулей и спуск за k-м |
-| F | [f_good_substrings.cpp](f_good_substrings.cpp) | Суффиксный массив и общий префикс |
+| F | [f_good_substrings.cpp](f_good_substrings.cpp) | Два полиномиальных хеша и множество |
 | ZA | [za_bear_walls.cpp](za_bear_walls.cpp) | Разности соседей и КМП |
 | ZB | [zb_tavas.cpp](zb_tavas.cpp) | Совместимость перекрытий и свободные позиции |
 
