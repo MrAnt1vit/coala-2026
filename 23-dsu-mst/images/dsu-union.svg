@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="620" height="265" viewBox="0 0 620 265" role="img" aria-label="Объединение компонент СНМ через корни">
+  <rect width="620" height="265" fill="#fff"/>
+  <g font-family="Arial,sans-serif" font-size="17" fill="#334155"><text x="40" y="30">до объединения</text><text x="345" y="30">после unite(2, 5)</text></g>
+  <g stroke="#64748b" stroke-width="3" fill="none"><path d="M100 75L60 155M100 75L145 155M225 75L225 155M405 75L365 155M405 75L450 155M530 75L530 155"/><path d="M530 75L405 75" stroke="#16a34a" stroke-width="5"/></g>
+  <g fill="#fff" stroke="#1e3a8a" stroke-width="3"><circle cx="100" cy="75" r="21"/><circle cx="60" cy="155" r="21"/><circle cx="145" cy="155" r="21"/><circle cx="225" cy="75" r="21"/><circle cx="225" cy="155" r="21"/><circle cx="405" cy="75" r="21"/><circle cx="365" cy="155" r="21"/><circle cx="450" cy="155" r="21"/><circle cx="530" cy="75" r="21"/><circle cx="530" cy="155" r="21"/></g>
+  <g font-family="Arial,sans-serif" font-size="17" text-anchor="middle" fill="#111827"><text x="100" y="81">4</text><text x="60" y="161">2</text><text x="145" y="161">3</text><text x="225" y="81">1</text><text x="225" y="161">5</text><text x="405" y="81">4</text><text x="365" y="161">2</text><text x="450" y="161">3</text><text x="530" y="81">1</text><text x="530" y="161">5</text></g>
+  <text x="310" y="230" text-anchor="middle" font-family="Arial,sans-serif" font-size="17" fill="#15803d">меняется только pred[1] = 4</text>
+</svg>

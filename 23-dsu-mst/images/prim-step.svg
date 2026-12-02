@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="620" height="270" viewBox="0 0 620 270" role="img" aria-label="Шаг Прима: выбранные вершины слева, кандидаты справа">
+  <rect width="620" height="270" fill="#fff"/>
+  <rect x="20" y="20" width="230" height="230" rx="18" fill="#dbeafe"/>
+  <text x="135" y="45" font-family="Arial,sans-serif" font-size="16" text-anchor="middle" fill="#1e40af">уже в дереве S</text>
+  <path d="M255 20V250" stroke="#64748b" stroke-width="2" stroke-dasharray="7 6"/>
+  <g stroke-width="4" fill="none"><path d="M170 100L380 65" stroke="#16a34a" stroke-width="6"/><path d="M170 100L480 135" stroke="#94a3b8"/><path d="M95 185L410 210" stroke="#94a3b8"/><path d="M95 185L170 100" stroke="#2563eb"/></g>
+  <g font-family="Arial,sans-serif" font-size="18" fill="#111827"><text x="282" y="72">2 — берём</text><text x="323" y="126">4</text><text x="252" y="215">7</text></g>
+  <g fill="#fff" stroke="#1e3a8a" stroke-width="3"><circle cx="170" cy="100" r="18"/><circle cx="95" cy="185" r="18"/><circle cx="380" cy="65" r="18"/><circle cx="480" cy="135" r="18"/><circle cx="410" cy="210" r="18"/></g>
+</svg>

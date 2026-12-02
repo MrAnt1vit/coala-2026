@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="560" height="250" viewBox="0 0 560 250" role="img" aria-label="Четыре вершины и три ребра остова">
+  <rect width="560" height="250" fill="#fff"/>
+  <g stroke="#2563eb" stroke-width="6" stroke-linecap="round"><path d="M90 65L250 55L430 65" fill="none"/><path d="M250 55L260 190"/></g>
+  <path d="M90 65L260 190" fill="none" stroke="#9ca3af" stroke-width="4" stroke-dasharray="8 7"/>
+  <g fill="#fff" stroke="#1e3a8a" stroke-width="3"><circle cx="90" cy="65" r="19"/><circle cx="250" cy="55" r="19"/><circle cx="430" cy="65" r="19"/><circle cx="260" cy="190" r="19"/></g>
+  <g font-family="Arial,sans-serif" font-size="18" text-anchor="middle" fill="#111827"><text x="90" y="71">1</text><text x="250" y="61">2</text><text x="430" y="71">3</text><text x="260" y="196">4</text></g>
+  <text x="348" y="205" font-family="Arial,sans-serif" font-size="16" fill="#6b7280">серое ребро создаст цикл</text>
+</svg>
