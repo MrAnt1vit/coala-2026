@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="610" height="285" viewBox="0 0 610 285" role="img" aria-label="Ребро 1–2 делит дерево из пяти вершин на части размеров 2 и 3">
+  <rect width="610" height="285" fill="#fff"/>
+  <g font-family="Arial,sans-serif" font-size="17" fill="#334155"><text x="45" y="35">2 вершины</text><text x="410" y="35">3 вершины</text><text x="260" y="272">Через ребро 1–2 проходят 2 · 3 = 6 путей</text></g>
+  <rect x="35" y="48" width="180" height="175" rx="18" fill="#dbeafe"/>
+  <rect x="365" y="48" width="220" height="175" rx="18" fill="#dcfce7"/>
+  <g fill="none" stroke-width="5" stroke-linecap="round"><path d="M110 100L110 175" stroke="#2563eb"/><path d="M110 100L425 100" stroke="#f97316" stroke-dasharray="12 7"/><path d="M425 100L410 175M425 100L510 175" stroke="#16a34a"/></g>
+  <g fill="#fff" stroke="#334155" stroke-width="3"><circle cx="110" cy="100" r="22"/><circle cx="110" cy="175" r="22"/><circle cx="425" cy="100" r="22"/><circle cx="410" cy="175" r="22"/><circle cx="510" cy="175" r="22"/></g>
+  <g font-family="Arial,sans-serif" font-size="18" fill="#111827" text-anchor="middle"><text x="110" y="106">1</text><text x="110" y="181">5</text><text x="425" y="106">2</text><text x="410" y="181">3</text><text x="510" y="181">4</text></g>
+</svg>

@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="680" height="300" viewBox="0 0 680 300" role="img" aria-label="Подъём на пять уровней по дереву: прыжок на четыре уровня, затем на один">
+  <rect width="680" height="300" fill="#fff"/>
+  <text x="28" y="35" font-family="Arial,sans-serif" font-size="19" fill="#111827">Подъём от вершины 6 на 5 рёбер: 5 = 4 + 1</text>
+  <path d="M80 185H600" stroke="#94a3b8" stroke-width="5"/>
+  <path d="M600 156Q350 42 184 156" fill="none" stroke="#2563eb" stroke-width="5"/>
+  <path d="M184 207H80" stroke="#16a34a" stroke-width="5"/>
+  <path d="M80 207l15 -10M80 207l15 10" fill="none" stroke="#16a34a" stroke-width="4"/>
+  <g fill="#fff" stroke="#334155" stroke-width="3"><circle cx="80" cy="185" r="22"/><circle cx="184" cy="185" r="22"/><circle cx="288" cy="185" r="22"/><circle cx="392" cy="185" r="22"/><circle cx="496" cy="185" r="22"/><circle cx="600" cy="185" r="22"/></g>
+  <g font-family="Arial,sans-serif" font-size="18" text-anchor="middle" fill="#111827"><text x="80" y="191">1</text><text x="184" y="191">2</text><text x="288" y="191">3</text><text x="392" y="191">4</text><text x="496" y="191">5</text><text x="600" y="191">6</text><text x="390" y="90" fill="#1d4ed8">прыжок на 4</text><text x="132" y="244" fill="#15803d">на 1</text></g>
+</svg>
