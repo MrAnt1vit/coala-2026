@@ -1,0 +1,20 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="900" height="260" viewBox="0 0 900 260">
+  <rect width="900" height="260" rx="18" fill="#f8fafc"/>
+  <style>text{font-family:Arial,sans-serif;fill:#172033}.small{font-size:16px}.label{font-size:18px;font-weight:bold}.num{font-size:21px;font-weight:bold}</style>
+  <text x="24" y="31" class="label">Запрос [0, 4], длина 5: два блока длины 4</text>
+  <text x="80" y="77" class="small">индекс</text>
+  <text x="80" y="119" class="small">a[i]</text>
+  <text x="80" y="171" class="small">слева</text>
+  <text x="80" y="218" class="small">справа</text>
+  <g text-anchor="middle">
+    <text x="232" y="77" class="small">0</text><text x="322" y="77" class="small">1</text><text x="412" y="77" class="small">2</text><text x="502" y="77" class="small">3</text><text x="592" y="77" class="small">4</text>
+    <text x="232" y="119" class="num">10</text><text x="322" y="119" class="num">2</text><text x="412" y="119" class="num">3</text><text x="502" y="119" class="num">5</text><text x="592" y="119" class="num">7</text>
+  </g>
+  <g fill="none" stroke-width="6" stroke-linecap="round">
+    <path d="M205 160 H529" stroke="#2563eb"/><path d="M295 207 H619" stroke="#ea580c"/>
+  </g>
+  <circle cx="322" cy="183" r="9" fill="#7c3aed"/>
+  <text x="670" y="163" class="small">st[2][0] = 2</text>
+  <text x="670" y="209" class="small">st[2][1] = 2</text>
+  <text x="24" y="248" class="small">Пересечение содержит индексы 1–3; для min повторный учёт не меняет ответ.</text>
+</svg>
