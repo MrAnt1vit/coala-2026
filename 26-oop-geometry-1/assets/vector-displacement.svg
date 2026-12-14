@@ -1,0 +1,21 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="760" height="330" viewBox="0 0 760 330" role="img" aria-labelledby="title desc">
+  <title id="title">Вектор как перемещение между точками</title>
+  <desc id="desc">Стрелка из A в B переносится к началу координат. В обоих случаях смещение равно x2 минус x1 по горизонтали и y2 минус y1 по вертикали.</desc>
+  <defs>
+    <marker id="arrow" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse"><path d="M0 0 L10 5 L0 10 Z" fill="#2563eb"/></marker>
+  </defs>
+  <rect width="760" height="330" rx="18" fill="#f8fafc"/>
+  <path d="M64 265H690 M240 292V40" stroke="#94a3b8" stroke-width="2"/>
+  <text x="696" y="270" font-family="Arial" font-size="18" fill="#475569">x</text>
+  <text x="229" y="32" font-family="Arial" font-size="18" fill="#475569">y</text>
+  <path d="M610 228L460 78" stroke="#2563eb" stroke-width="5" marker-end="url(#arrow)"/>
+  <path d="M240 265L90 115" stroke="#2563eb" stroke-width="5" marker-end="url(#arrow)"/>
+  <circle cx="610" cy="228" r="5" fill="#0f172a"/><circle cx="460" cy="78" r="5" fill="#0f172a"/><circle cx="240" cy="265" r="5" fill="#0f172a"/>
+  <text x="618" y="246" font-family="Arial" font-size="18" fill="#0f172a">A(x₁, y₁)</text>
+  <text x="465" y="68" font-family="Arial" font-size="18" fill="#0f172a">B(x₂, y₂)</text>
+  <text x="213" y="286" font-family="Arial" font-size="18" fill="#0f172a">O</text>
+  <path d="M610 228H460V78" fill="none" stroke="#cbd5e1" stroke-width="2" stroke-dasharray="6 5"/>
+  <text x="560" y="211" font-family="Arial" font-size="16" fill="#475569">Δx = x₂ − x₁</text>
+  <text x="470" y="168" font-family="Arial" font-size="16" fill="#475569">Δy = y₂ − y₁</text>
+  <text x="50" y="314" font-family="Arial" font-size="15" fill="#475569">Та же стрелка после переноса к O</text>
+</svg>

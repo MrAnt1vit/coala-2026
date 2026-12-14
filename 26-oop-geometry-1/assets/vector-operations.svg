@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="800" height="330" viewBox="0 0 800 330" role="img" aria-labelledby="title desc">
+  <title id="title">Сумма и разность векторов</title>
+  <desc id="desc">Слева вектор b приложен к концу a, а результат идёт из общего начала в конец b. Справа a и b начинаются вместе, разность a минус b направлена от конца b к концу a.</desc>
+  <defs><marker id="blue" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0L10 5L0 10Z" fill="#2563eb"/></marker><marker id="orange" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0L10 5L0 10Z" fill="#ea580c"/></marker><marker id="green" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0L10 5L0 10Z" fill="#16a34a"/></marker></defs>
+  <rect width="800" height="330" rx="18" fill="#f8fafc"/><path d="M400 28V300" stroke="#cbd5e1" stroke-width="2"/>
+  <text x="90" y="42" font-family="Arial" font-size="21" font-weight="bold" fill="#0f172a">a + b</text><text x="490" y="42" font-family="Arial" font-size="21" font-weight="bold" fill="#0f172a">a − b</text>
+  <path d="M80 250L220 180" stroke="#2563eb" stroke-width="5" marker-end="url(#blue)"/><path d="M220 180L310 90" stroke="#ea580c" stroke-width="5" marker-end="url(#orange)"/><path d="M80 250L310 90" stroke="#16a34a" stroke-width="4" marker-end="url(#green)"/>
+  <text x="143" y="227" font-family="Arial" font-size="17" fill="#2563eb">a</text><text x="268" y="158" font-family="Arial" font-size="17" fill="#ea580c">b</text><text x="166" y="145" font-family="Arial" font-size="17" fill="#16a34a">a+b</text>
+  <path d="M480 250L620 130" stroke="#2563eb" stroke-width="5" marker-end="url(#blue)"/><path d="M480 250L570 215" stroke="#ea580c" stroke-width="5" marker-end="url(#orange)"/><path d="M570 215L620 130" stroke="#16a34a" stroke-width="4" marker-end="url(#green)"/>
+  <text x="555" y="163" font-family="Arial" font-size="17" fill="#2563eb">a</text><text x="535" y="246" font-family="Arial" font-size="17" fill="#ea580c">b</text><text x="630" y="181" font-family="Arial" font-size="17" fill="#16a34a">a−b</text>
+  <text x="61" y="277" font-family="Arial" font-size="16" fill="#475569">O</text><text x="461" y="277" font-family="Arial" font-size="16" fill="#475569">O</text>
+</svg>
