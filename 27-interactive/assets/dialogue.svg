@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="760" height="320" viewBox="0 0 760 320" role="img" aria-labelledby="title desc">
+  <title id="title">Диалог решения с интерактором</title>
+  <desc id="desc">Решение печатает запрос и сбрасывает буфер, после чего интерактор присылает ответ. Только затем решение выбирает следующий запрос.</desc>
+  <defs><marker id="arrow" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse"><path d="M0 0L10 5L0 10Z" fill="#2563eb"/></marker><marker id="back" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse"><path d="M0 0L10 5L0 10Z" fill="#ea580c"/></marker></defs>
+  <rect width="760" height="320" rx="18" fill="#f8fafc"/>
+  <rect x="55" y="30" width="245" height="53" rx="10" fill="#dbeafe"/><text x="92" y="64" font-family="Arial" font-size="22" fill="#1e3a8a">Наша программа</text>
+  <rect x="460" y="30" width="245" height="53" rx="10" fill="#ffedd5"/><text x="511" y="64" font-family="Arial" font-size="22" fill="#9a3412">Интерактор</text>
+  <path d="M178 83V290 M582 83V290" stroke="#94a3b8" stroke-width="2" stroke-dasharray="6 5"/>
+  <path d="M180 125H575" stroke="#2563eb" stroke-width="4" marker-end="url(#arrow)"/><text x="255" y="113" font-family="Arial" font-size="18" fill="#1e3a8a">запрос + flush</text>
+  <path d="M580 190H185" stroke="#ea580c" stroke-width="4" marker-end="url(#back)"/><text x="330" y="178" font-family="Arial" font-size="18" fill="#9a3412">ответ</text>
+  <path d="M180 255H575" stroke="#2563eb" stroke-width="4" marker-end="url(#arrow)"/><text x="260" y="243" font-family="Arial" font-size="18" fill="#1e3a8a">следующий запрос</text>
+</svg>

@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="760" height="240" viewBox="0 0 760 240" role="img" aria-labelledby="title desc">
+  <title id="title">Бинарный поиск первой неравной пары</title>
+  <desc id="desc">Значения 1,1,4,5,5: пара позиций 1 и 2 равна, пара позиций 3 и 4 различна. Одинокое число 4 стоит в начале первой неравной пары.</desc>
+  <rect width="760" height="240" rx="18" fill="#f8fafc"/>
+  <text x="40" y="55" font-family="Arial" font-size="18" fill="#475569">Позиция</text><text x="40" y="118" font-family="Arial" font-size="18" fill="#475569">Значение</text>
+  <g font-family="Arial" text-anchor="middle" font-size="22" fill="#0f172a"><text x="270" y="55">1</text><text x="360" y="55">2</text><text x="450" y="55">3</text><text x="540" y="55">4</text><text x="630" y="55">5</text><text x="270" y="118">1</text><text x="360" y="118">1</text><text x="450" y="118">4</text><text x="540" y="118">5</text><text x="630" y="118">5</text></g>
+  <rect x="230" y="75" width="170" height="65" rx="10" fill="none" stroke="#16a34a" stroke-width="3"/><rect x="410" y="75" width="170" height="65" rx="10" fill="none" stroke="#ea580c" stroke-width="3"/>
+  <text x="266" y="178" font-family="Arial" font-size="18" fill="#15803d">равны</text><text x="430" y="178" font-family="Arial" font-size="18" fill="#c2410c">различны</text>
+  <path d="M450 142V197" stroke="#2563eb" stroke-width="3"/><text x="366" y="224" font-family="Arial" font-size="18" fill="#1d4ed8">первая неравная пара → ответ 4</text>
+</svg>
